@@ -1,0 +1,15 @@
+# The only file to edit. Paths below "project" are relative to it.
+title   = "Articles API and role-playing game"   # shown at the top of the report
+title_fr = "API d'articles et jeu de rôle"      # optional: the title on the French page
+project = "example"                # folder of your project: "." if it is this one
+code    = ["app"]                  # folders whose coverage is measured
+tests   = "tests"                  # folder of your pytest tests
+install = "-r requirements.txt"    # what pip must install for your project ("" for nothing)
+
+# Load test: many visitors at the same time. Not a web app? Delete this whole section.
+[load]
+start   = "python -m app.api"      # command that starts your web app
+url     = "http://127.0.0.1:8000"  # address where it answers
+file    = "load/locustfile.py"     # what the visitors do
+users   = 20
+seconds = 20

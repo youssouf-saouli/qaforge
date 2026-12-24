@@ -1,7 +1,7 @@
 # QAForge brand
 
-**EN:** A full test protocol you can read like a report: unit, API and load tests, all green.
-**FR:** Un protocole de test complet lisible comme un rapport : unitaires, API et charge.
+**EN:** Starter kit that turns Python tests into a report anyone can read.
+**FR:** Kit de départ qui transforme des tests Python en rapport que tout le monde comprend.
 
 ## Logo
 An anvil and a tick cut out of its base, so neither part works alone.
@@ -13,7 +13,7 @@ An anvil and a tick cut out of its base, so neither part works alone.
 | `logo-mono.svg`, `mark-mono.svg` | one colour (`currentColor`) |
 | `mark.svg`, `mark-dark.svg` | symbol alone, light and dark backgrounds |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | browser tab and home screen |
-| `og.png` | social preview, 1200 x 630 |
+| `../og.png` | social preview, 1200 x 630 |
 
 Wordmarks are outlines, no font needed. Clear space: a quarter of the mark on every side. Minimum: logo 26 px high, icon 16 px. Full board: `brand-board.png`.
 

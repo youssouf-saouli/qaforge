@@ -1,9 +1,9 @@
+report/
 .venv/
 __pycache__/
 .pytest_cache/
 .coverage
 *.pyc
-build/
 
 # private notes
 /LEARNING.md

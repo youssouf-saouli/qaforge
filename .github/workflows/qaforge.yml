@@ -1,0 +1,31 @@
+# At each push: run the tests, write the report, publish it on GitHub Pages.
+# Once, in your repository: Settings > Pages > Source: GitHub Actions.
+name: QAForge
+on: [push, pull_request, workflow_dispatch]
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: "qaforge-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    outputs: { report: "${{ steps.report.outputs.ready }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python qaforge install
+      - run: python qaforge
+      - id: report        # a report with failures is useful too, so it is published in both cases
+        if: ${{ !cancelled() }}
+        run: test -f report/index.html && echo "ready=yes" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() && steps.report.outputs.ready == 'yes' }}
+        with: { path: report }
+  publish:
+    needs: test
+    # Only from the main branch. The QAForge repository itself is skipped: its Pages site is the docs/ folder.
+    if: ${{ !cancelled() && needs.test.outputs.report == 'yes' && github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && !(github.repository_owner_id == '177634033' && github.event.repository.name == 'qaforge') }}
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4
