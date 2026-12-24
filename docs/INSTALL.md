@@ -2,7 +2,7 @@
 
 *[Français](INSTALL.fr.md)*
 
-Just looking? Open the [example report](https://yous-ai.github.io/qaforge/example/): nothing to install.
+Just looking? Open the [example report](https://youssouf-saouli.github.io/qaforge/example/): nothing to install.
 
 ## Run the example on your computer
 You need Python 3.11 or newer (https://www.python.org/downloads/). In a terminal, inside the project folder:

@@ -2,7 +2,7 @@
 
 *[English](INSTALL.md)*
 
-Juste pour voir ? Ouvrez le [rapport d'exemple](https://yous-ai.github.io/qaforge/example/?lang=fr) : rien à installer.
+Juste pour voir ? Ouvrez le [rapport d'exemple](https://youssouf-saouli.github.io/qaforge/example/?lang=fr) : rien à installer.
 
 ## Lancer l'exemple sur votre ordinateur
 Il faut Python 3.11 ou plus récent (https://www.python.org/downloads/). Dans un terminal, dans le dossier du projet :

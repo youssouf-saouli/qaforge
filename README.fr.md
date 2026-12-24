@@ -6,7 +6,7 @@
 
 Copiez ce kit dans un projet Python ou Flask et faites un push. GitHub lance vos tests pytest et publie une page web qui dit, en français et en anglais, **ce qui a été testé, ce qui était attendu et ce que votre programme a vraiment donné**.
 
-**[Utiliser ce modèle](https://github.com/yous-ai/qaforge/generate)** · **[Voir un vrai rapport](https://yous-ai.github.io/qaforge/example/?lang=fr)** · [Site](https://yous-ai.github.io/qaforge/?lang=fr)
+**[Utiliser ce modèle](https://github.com/youssouf-saouli/qaforge/generate)** · **[Voir un vrai rapport](https://youssouf-saouli.github.io/qaforge/example/?lang=fr)** · [Site](https://youssouf-saouli.github.io/qaforge/?lang=fr)
 
 ![Un rapport QAForge](docs/screenshots/report-fr.png)
 

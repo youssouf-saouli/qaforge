@@ -59,7 +59,7 @@ pre{background:var(--ink);color:#E7E8E4;padding:14px;margin:12px 0 0;overflow:au
 <main class="sheet" id="page"></main>
 <script id="data" type="application/json">"@@DATA@@"</script>
 <script>
-const D = JSON.parse(document.getElementById('data').textContent), KIT = 'https://yous-ai.github.io/qaforge/';
+const D = JSON.parse(document.getElementById('data').textContent), KIT = 'https://youssouf-saouli.github.io/qaforge/';
 const T = {
 en: {report: 'Test report', good: 'Everything passed', bad: n => n === 1 ? '1 problem to fix' : `${n} problems to fix`, none: 'No test was run', made: 'Run on', source: 'source code',
  fTests: 'tests passed', fSkip: n => `, ${n} skipped`, fCov: 'of the code was run by the tests', fLoad: n => `failed out of ${n} requests`, fP95: '95% of requests took this time or less',
